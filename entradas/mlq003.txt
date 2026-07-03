@@ -1,0 +1,9 @@
+# Archivo: mlq003.txt
+# etiqueta; burst time (BT); arrival time (AT);Queue (Q);Priority(5>1)
+proc1;4;0;1;3
+proc2;8;1;2;2
+proc3;3;2;1;5
+proc4;15;3;3;4
+proc5;6;5;2;5
+proc6;2;7;1;2
+proc7;9;9;3;1
