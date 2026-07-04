@@ -78,8 +78,9 @@ void PlanificadorMLQ::cargarProcesos(const std::string &rutaArchivo) {
 
   std::sort(procesosPorLlegada.begin(), procesosPorLlegada.end(),
             [](Proceso *a, Proceso *b) {
-              if (a->at != b->at)
+              if (a->at != b->at) {
                 return a->at < b->at;
+              }
               return a->etiqueta < b->etiqueta;
             });
 }
